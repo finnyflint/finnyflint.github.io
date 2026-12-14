@@ -55,17 +55,22 @@ header .btn svg{width:14px;height:14px}
 @media(max-width:760px){header .btns{flex-wrap:wrap;gap:6px}header .btn{padding:6px 11px;font-size:13px}}
 </style>
 <style id="ff-lang-css">
-.ff-topnav{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);background:rgba(10,6,24,.78);border-bottom:1px solid rgba(160,130,255,.28);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left}
+/* One identical galaxy background on every page (book page looked a different
+   colour because school/CV pages had different/plain backgrounds behind the
+   translucent nav). Same nebula + starfield + base colour everywhere. */
+body{background:radial-gradient(900px 500px at 15% -5%,rgba(255,95,178,.28),transparent 60%),radial-gradient(900px 550px at 85% 10%,rgba(90,170,255,.26),transparent 60%),radial-gradient(700px 500px at 50% 65%,rgba(130,80,255,.20),transparent 65%),#0a0618!important}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.9;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff,transparent),radial-gradient(1px 1px at 32% 68%,#ffd7ee,transparent),radial-gradient(2px 2px at 54% 14%,#fff,transparent),radial-gradient(1px 1px at 71% 42%,#cfe6ff,transparent),radial-gradient(1.5px 1.5px at 86% 78%,#fff,transparent),radial-gradient(1px 1px at 24% 88%,#fff,transparent),radial-gradient(2px 2px at 93% 30%,#ffe3f3,transparent),radial-gradient(1px 1px at 44% 52%,#fff,transparent),radial-gradient(1.5px 1.5px at 64% 90%,#d9ecff,transparent),radial-gradient(1px 1px at 5% 55%,#fff,transparent);background-size:640px 640px}
+body>*{position:relative}
+.ff-topnav{position:sticky!important;top:0;z-index:50;backdrop-filter:blur(12px);background:rgba(10,6,24,.92)!important;border-bottom:1px solid rgba(160,130,255,.28);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left}
 .ff-topnav,.ff-topnav *{box-sizing:border-box}
-.ff-topnav .ff-in{max-width:1140px;margin:0 auto;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.ff-topnav .ff-in{max-width:1140px;margin:0 auto;padding:8px 20px;display:flex;justify-content:flex-start;align-items:center;gap:14px;flex-wrap:wrap}
 .ff-topnav a{margin:0!important;box-shadow:none!important}
-.ff-topnav .ff-home{background:transparent!important;background-image:none!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;flex:0 0 auto!important;display:inline-flex;align-items:center;line-height:0}
-.ff-topnav .ff-home img{height:44px!important;width:auto!important;max-width:none!important;object-fit:contain!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:0!important;flex:none!important;display:block!important}
-.ff-topnav .ff-right{display:flex!important;align-items:center;gap:10px;flex-wrap:wrap!important;justify-content:flex-end;min-width:0}
-.ff-topnav .ff-links{display:flex;align-items:center;gap:4px;flex-wrap:nowrap;white-space:nowrap}
+.ff-topnav .ff-right{display:flex!important;align-items:center;gap:10px;flex-wrap:wrap!important;justify-content:flex-start!important;min-width:0;flex:1 1 auto}
+.ff-topnav .ff-links{display:flex;align-items:center;gap:4px;flex-wrap:nowrap;white-space:nowrap;justify-content:flex-start}
 .ff-topnav .ff-links a{color:#cdbcf2;text-decoration:none;font-weight:600;font-size:13.5px;padding:7px 9px;border-radius:999px;background:none}
 .ff-topnav .ff-links a:hover{color:#fff;background:rgba(90,170,255,.14)}
 .ff-topnav .ff-links a.current{color:#fff;background:linear-gradient(90deg,rgba(255,95,178,.85),rgba(90,170,255,.85))}
+.ff-topnav .ff-lang{margin-left:auto!important}
 .ff-lang{display:inline-flex!important;visibility:visible!important;opacity:1!important;align-items:center;gap:2px;background:#170d33!important;background-image:none!important;border:1px solid rgba(160,130,255,.65)!important;border-radius:999px!important;padding:3px!important;margin:0!important;box-shadow:0 4px 18px rgba(0,0,0,.35)!important;flex:0 0 auto!important;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important}
 .ff-lang a{color:#cdbcf2!important;text-decoration:none!important;font-weight:700!important;font-size:13px!important;padding:5px 10px!important;margin:0!important;border:0!important;border-radius:999px!important;background:transparent!important;background-image:none!important;box-shadow:none!important;line-height:1.2!important}
 .ff-lang a:hover{color:#fff!important;background:rgba(90,170,255,.18)!important}
@@ -74,10 +79,9 @@ header .btn svg{width:14px;height:14px}
 .ff-lang-float{position:absolute!important;top:14px!important;right:14px!important;z-index:60!important}
 @media(max-width:760px){
 .ff-topnav .ff-in{padding:7px 12px!important;gap:6px 8px!important}
-.ff-topnav .ff-home img{height:38px!important}
 .ff-topnav .ff-right{display:contents!important}
 .ff-topnav .ff-lang{order:2!important;margin-left:auto!important}
-.ff-topnav .ff-links{order:3!important;flex:1 1 100%!important;display:flex!important;flex-wrap:wrap!important;justify-content:flex-end!important;white-space:normal!important;gap:2px!important}
+.ff-topnav .ff-links{order:3!important;flex:1 1 100%!important;display:flex!important;flex-wrap:wrap!important;justify-content:flex-start!important;white-space:normal!important;gap:2px!important}
 .ff-topnav .ff-links a{font-size:12.5px!important;padding:6px 7px!important}
 }
 </style><link rel="alternate" hreflang="en" href="https://finnyflint.github.io/index.html"><link rel="alternate" hreflang="sl" href="https://finnyflint.github.io/index-sl.html"></head>
@@ -89,10 +93,6 @@ header .btn svg{width:14px;height:14px}
 <p class="tagline">Illustrator and designer from Slovenia. I draw characters, fan art, pets and cosy little illustrations, and I just love creating.</p>
 <div class="btns">
 <a class="btn main" href="https://ko-fi.com/finnyflint/commissions">Commission me on Ko-fi</a>
-<a class="btn ghost" href="#gallery">See my art</a>
-<a class="btn ghost" href="book.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:7px"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>My book: MUTANTS</a>
-
-<a class="btn ghost" href="school-projects.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:7px"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><path d="M22 10v6"/></svg>School projects</a> <a class="btn ghost" href="https://2srr0s-5f.myshopify.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:7px"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>Shop</a>
 </div>
 </header>
 <main class="wrap">
