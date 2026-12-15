@@ -53,6 +53,16 @@ header .btns{gap:8px;flex-wrap:nowrap}
 header .btn{padding:7px 14px;font-size:14px;white-space:nowrap}
 header .btn svg{width:14px;height:14px}
 @media(max-width:760px){header .btns{flex-wrap:wrap;gap:6px}header .btn{padding:6px 11px;font-size:13px}}
+
+.contact-form{display:grid;gap:12px;margin-top:16px}
+.contact-form label{font-weight:700;font-size:14px;color:var(--ink)}
+.contact-form input,.contact-form textarea{width:100%;margin-top:5px;padding:12px 14px;border-radius:12px;border:1px solid rgba(160,130,255,.45);background:rgba(10,6,24,.55);color:var(--ink);font:inherit;font-size:16px}
+.contact-form textarea{min-height:130px;resize:vertical}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--pink);outline-offset:1px;border-color:var(--blue)}
+.contact-form button{border:0;cursor:pointer;font:inherit;justify-self:start}
+.contact-note{font-size:14px;margin-top:12px}
+.contact-note a{color:var(--blue);font-weight:700}
+@media(max-width:760px){.contact-form button{width:100%;text-align:center}}
 </style>
 <style id="ff-lang-css">
 /* One identical galaxy background on every page (book page looked a different
@@ -170,6 +180,29 @@ header,section{background:transparent!important;background-image:none!important}
 <p style="margin-top:10px">Nisi prepričan o čem? Najprej mi piši, z veseljem se pogovorim o tvoji ideji.</p></div>
 </div>
 </section>
+<section id="contact">
+<h2>Kontaktiraj <span>me</span> 💌</h2>
+<div class="box">
+<p>Imaš vprašanje, idejo za naročilo ali kaj drugega, kar bi rad izvedel? Izpolni polja in klikni Pošlji — odprla se bo tvoja e-pošta s pripravljenim sporočilom zame. Tam lahko priložiš tudi referenčne slike.</p>
+<form class="contact-form" id="contact-form">
+<label>Tvoje ime<input name="name" type="text" required placeholder="Tvoje ime" autocomplete="name"></label>
+<label>Tvoj e-poštni naslov<input name="email" type="email" required placeholder="ti@primer.com" autocomplete="email"></label>
+<label>Zadeva<input name="subject" type="text" placeholder="Vprašanje o naročilu"></label>
+<label>Sporočilo<textarea name="message" required placeholder="Živjo Finny, vprašati bi želel o…"></textarea></label>
+<button class="btn main" type="submit">Pošlji po e-pošti ✉️</button>
+</form>
+<p class="contact-note">Ali mi piši neposredno: <a href="mailto:finnyflint@gmail.com">finnyflint@gmail.com</a></p>
+</div>
+</section>
+<script>
+document.getElementById('contact-form').addEventListener('submit',function(e){
+e.preventDefault();
+var f=new FormData(this);
+var subject=(f.get('subject')||'').trim()||'Sporočilo z moje spletne strani';
+var body='Sporočilo'+':\n'+f.get('message')+'\n\n'+'Ime'+': '+f.get('name')+'\n'+'Moj e-poštni naslov'+': '+f.get('email');
+window.location.href='mailto:finnyflint@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+</script>
 <section id="discord">
 <h2>Pridruži se mojemu Discord strežniku: <span>VRTC</span></h2>
 <div class="box">
