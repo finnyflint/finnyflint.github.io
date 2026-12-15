@@ -101,7 +101,7 @@ header,section{background:transparent!important;background-image:none!important}
 .ff-topnav .ff-links a{font-size:12.5px!important;padding:6px 7px!important}
 }
 </style><link rel="alternate" hreflang="en" href="https://finnyflint.github.io/index.html"><link rel="alternate" hreflang="sl" href="https://finnyflint.github.io/index-sl.html"></head>
-<body><nav class="ff-topnav" aria-label="Glavna navigacija"><div class="ff-in"><div class="ff-right"><div class="ff-links"><a href="index-sl.html" class="current" aria-current="page">Umetnost</a><a href="book-sl.html">Moja knjiga</a><a href="school-projects-sl.html">Šolski projekti</a><a href="cv-slovenian.html">Življenjepis</a><a href="https://ko-fi.com/finnyflint/commissions">Ko-fi</a><a href="https://2srr0s-5f.myshopify.com">Trgovina</a></div><div class="ff-lang" style="display:inline-flex;flex:none;visibility:visible;background:#170d33;border:1px solid rgba(160,130,255,.65);border-radius:999px" aria-label="Jezik"><a href="index.html">EN</a><span>|</span><a href="index-sl.html" class="on" aria-current="page">SL</a></div></div></div></nav>
+<body><nav class="ff-topnav" aria-label="Glavna navigacija"><div class="ff-in"><div class="ff-right"><div class="ff-links"><a href="index-sl.html" class="current" aria-current="page">Umetnost</a><a href="book-sl.html">Moja knjiga</a><a href="school-projects-sl.html">Šolski projekti</a><a href="cv-slovenian.html">Življenjepis</a><a href="https://ko-fi.com/finnyflint/commissions">Ko-fi</a><a href="contact-sl.html">Kontakt</a><a href="https://2srr0s-5f.myshopify.com">Trgovina</a></div><div class="ff-lang" style="display:inline-flex;flex:none;visibility:visible;background:#170d33;border:1px solid rgba(160,130,255,.65);border-radius:999px" aria-label="Jezik"><a href="index.html">EN</a><span>|</span><a href="index-sl.html" class="on" aria-current="page">SL</a></div></div></div></nav>
 
 
 <header>
@@ -177,32 +177,9 @@ header,section{background:transparent!important;background-image:none!important}
 <ul><li>Povej mi, kaj bi rad imel narisano, in dodaj referenčne slike</li>
 <li>S tabo bom potrdila podrobnosti in ceno</li>
 <li>Narišem in ti pošljem končno ilustracijo</li></ul>
-<p style="margin-top:10px">Nisi prepričan o čem? Najprej mi piši, z veseljem se pogovorim o tvoji ideji.</p></div>
+<p style="margin-top:10px">Nisi prepričan o čem? Najprej mi piši, z veseljem se pogovorim o tvoji ideji.</p><p style="margin-top:10px">Najprej vprašanje? <a href="contact-sl.html" style="color:var(--blue);font-weight:700">Kontaktiraj me →</a></p></div>
 </div>
 </section>
-<section id="contact">
-<h2>Kontaktiraj <span>me</span> 💌</h2>
-<div class="box">
-<p>Imaš vprašanje, idejo za naročilo ali kaj drugega, kar bi rad izvedel? Izpolni polja in klikni Pošlji — odprla se bo tvoja e-pošta s pripravljenim sporočilom zame. Tam lahko priložiš tudi referenčne slike.</p>
-<form class="contact-form" id="contact-form">
-<label>Tvoje ime<input name="name" type="text" required placeholder="Tvoje ime" autocomplete="name"></label>
-<label>Tvoj e-poštni naslov<input name="email" type="email" required placeholder="ti@primer.com" autocomplete="email"></label>
-<label>Zadeva<input name="subject" type="text" placeholder="Vprašanje o naročilu"></label>
-<label>Sporočilo<textarea name="message" required placeholder="Živjo Finny, vprašati bi želel o…"></textarea></label>
-<button class="btn main" type="submit">Pošlji po e-pošti ✉️</button>
-</form>
-<p class="contact-note">Ali mi piši neposredno: <a href="mailto:finnyflint@gmail.com">finnyflint@gmail.com</a></p>
-</div>
-</section>
-<script>
-document.getElementById('contact-form').addEventListener('submit',function(e){
-e.preventDefault();
-var f=new FormData(this);
-var subject=(f.get('subject')||'').trim()||'Sporočilo z moje spletne strani';
-var body='Sporočilo'+':\n'+f.get('message')+'\n\n'+'Ime'+': '+f.get('name')+'\n'+'Moj e-poštni naslov'+': '+f.get('email');
-window.location.href='mailto:finnyflint@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
-});
-</script>
 <section id="discord">
 <h2>Pridruži se mojemu Discord strežniku: <span>VRTC</span></h2>
 <div class="box">
