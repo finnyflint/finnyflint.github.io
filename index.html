@@ -101,7 +101,7 @@ header,section{background:transparent!important;background-image:none!important}
 .ff-topnav .ff-links a{font-size:12.5px!important;padding:6px 7px!important}
 }
 </style><link rel="alternate" hreflang="en" href="https://finnyflint.github.io/index.html"><link rel="alternate" hreflang="sl" href="https://finnyflint.github.io/index-sl.html"></head>
-<body><nav class="ff-topnav" aria-label="Main"><div class="ff-in"><div class="ff-right"><div class="ff-links"><a href="index.html" class="current" aria-current="page">Art</a><a href="book.html">My book</a><a href="school-projects.html">School projects</a><a href="cv-english.html">CV</a><a href="https://ko-fi.com/finnyflint/commissions">Ko-fi</a><a href="https://2srr0s-5f.myshopify.com">Shop</a></div><div class="ff-lang" style="display:inline-flex;flex:none;visibility:visible;background:#170d33;border:1px solid rgba(160,130,255,.65);border-radius:999px" aria-label="Language"><a href="index.html" class="on" aria-current="page">EN</a><span>|</span><a href="index-sl.html">SL</a></div></div></div></nav>
+<body><nav class="ff-topnav" aria-label="Main"><div class="ff-in"><div class="ff-right"><div class="ff-links"><a href="index.html" class="current" aria-current="page">Art</a><a href="book.html">My book</a><a href="school-projects.html">School projects</a><a href="cv-english.html">CV</a><a href="https://ko-fi.com/finnyflint/commissions">Ko-fi</a><a href="contact.html">Contact</a><a href="https://2srr0s-5f.myshopify.com">Shop</a></div><div class="ff-lang" style="display:inline-flex;flex:none;visibility:visible;background:#170d33;border:1px solid rgba(160,130,255,.65);border-radius:999px" aria-label="Language"><a href="index.html" class="on" aria-current="page">EN</a><span>|</span><a href="index-sl.html">SL</a></div></div></div></nav>
 
 
 <header>
@@ -177,32 +177,9 @@ header,section{background:transparent!important;background-image:none!important}
 <ul><li>Tell me what you'd like drawn, with any reference pictures</li>
 <li>I'll confirm the details and price with you</li>
 <li>I draw it and send you the finished artwork</li></ul>
-<p style="margin-top:10px">Not sure about something? Message me first, I'm happy to chat about your idea.</p></div>
+<p style="margin-top:10px">Not sure about something? Message me first, I'm happy to chat about your idea.</p><p style="margin-top:10px">Questions first? <a href="contact.html" style="color:var(--blue);font-weight:700">Contact me →</a></p></div>
 </div>
 </section>
-<section id="contact">
-<h2>Contact <span>me</span> 💌</h2>
-<div class="box">
-<p>Have a question, a commission idea, or something else you'd like to know? Fill in the box and tap Send — your email app will open with the message ready to send to me. You can attach reference pictures there too.</p>
-<form class="contact-form" id="contact-form">
-<label>Your name<input name="name" type="text" required placeholder="Your name" autocomplete="name"></label>
-<label>Your email<input name="email" type="email" required placeholder="you@example.com" autocomplete="email"></label>
-<label>Subject<input name="subject" type="text" placeholder="Question about a commission"></label>
-<label>Message<textarea name="message" required placeholder="Hi Finny, I would like to ask about…"></textarea></label>
-<button class="btn main" type="submit">Send by email ✉️</button>
-</form>
-<p class="contact-note">Or email me directly: <a href="mailto:finnyflint@gmail.com">finnyflint@gmail.com</a></p>
-</div>
-</section>
-<script>
-document.getElementById('contact-form').addEventListener('submit',function(e){
-e.preventDefault();
-var f=new FormData(this);
-var subject=(f.get('subject')||'').trim()||'Message from my website';
-var body='Message'+':\n'+f.get('message')+'\n\n'+'Name'+': '+f.get('name')+'\n'+'My email'+': '+f.get('email');
-window.location.href='mailto:finnyflint@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
-});
-</script>
 <section id="discord">
 <h2>Join my Discord server: <span>VRTC</span></h2>
 <div class="box">
